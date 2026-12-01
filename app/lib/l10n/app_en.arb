@@ -1,0 +1,79 @@
+{
+  "@@locale": "en",
+  "@@last_modified": "2026-05-19",
+
+  "appName": "Skalio",
+  "@appName": { "description": "Application name" },
+
+  "errorGeneric": "Something went wrong. Please try again.",
+  "@errorGeneric": { "description": "Generic error shown for unknown failures" },
+
+  "errorNetwork": "No internet connection. Please check your network.",
+  "@errorNetwork": { "description": "Shown when the device is offline" },
+
+  "errorAuth": "Sign-in failed. Please try again.",
+  "@errorAuth": { "description": "Shown when authentication fails" },
+
+  "errorStorage": "Could not save your data. Please try again.",
+  "@errorStorage": { "description": "Shown when a Firestore write fails" },
+
+  "signInWithGoogle": "Continue with Google",
+  "@signInWithGoogle": { "description": "Google sign-in button label" },
+
+  "onboardingWelcomeTitle": "Meet your trend weight",
+  "@onboardingWelcomeTitle": { "description": "Welcome screen headline" },
+
+  "onboardingWelcomeBody": "Daily weigh-ins are noisy. Skalio shows you the real signal — your smoothed trend weight.",
+  "@onboardingWelcomeBody": { "description": "Welcome screen body copy" },
+
+  "onboardingGoalLabel": "My goal is to",
+  "@onboardingGoalLabel": { "description": "Goal selection label" },
+
+  "goalLose": "Lose weight",
+  "@goalLose": { "description": "Goal option: losing weight" },
+
+  "goalGain": "Gain weight",
+  "@goalGain": { "description": "Goal option: gaining weight" },
+
+  "goalMaintain": "Maintain weight",
+  "@goalMaintain": { "description": "Goal option: maintaining weight" },
+
+  "unitMetric": "kg",
+  "@unitMetric": { "description": "Metric unit label" },
+
+  "unitImperial": "lbs",
+  "@unitImperial": { "description": "Imperial unit label" },
+
+  "dashboardTrendLabel": "Trend weight",
+  "@dashboardTrendLabel": { "description": "Dashboard trend weight section label" },
+
+  "dashboardRawLabel": "Today",
+  "@dashboardRawLabel": { "description": "Dashboard raw weight section label" },
+
+  "logWeightButton": "Log weight",
+  "@logWeightButton": { "description": "FAB label on dashboard" },
+
+  "logConfirmationTitle": "Logged!",
+  "@logConfirmationTitle": { "description": "Log confirmation headline" },
+
+  "settingsTitle": "Settings",
+  "@settingsTitle": { "description": "Settings screen title" },
+
+  "settingsAccountSection": "Account",
+  "@settingsAccountSection": { "description": "Account settings section header" },
+
+  "settingsDataSection": "Data",
+  "@settingsDataSection": { "description": "Data settings section header" },
+
+  "signOut": "Sign out",
+  "@signOut": { "description": "Sign out button label" },
+
+  "tipJarTitle": "Support Skalio",
+  "@tipJarTitle": { "description": "Tip jar screen title" },
+
+  "tipConfirmationTitle": "Thank you!",
+  "@tipConfirmationTitle": { "description": "Tip confirmation headline" },
+
+  "proLabel": "Pro",
+  "@proLabel": { "description": "Pro badge label" }
+}
