@@ -1,6 +1,6 @@
 {
   "@@locale": "en",
-  "@@last_modified": "2026-05-19",
+  "@@last_modified": "2026-12-03",
 
   "appName": "Skalio",
   "@appName": { "description": "Application name" },
@@ -16,6 +16,101 @@
 
   "errorStorage": "Could not save your data. Please try again.",
   "@errorStorage": { "description": "Shown when a Firestore write fails" },
+
+  "errorOffline": "You're offline. Your data is safe.",
+  "@errorOffline": { "description": "Shown when no internet connection on launch" },
+
+  "errorWriteFailed": "Couldn't save your entry. Please try again.",
+  "@errorWriteFailed": { "description": "Shown when a Firestore write fails for a weight entry" },
+
+  "errorReadFailed": "Couldn't load your data. Pull down to refresh.",
+  "@errorReadFailed": { "description": "Shown when a Firestore read fails" },
+
+  "errorHealthConnectUnavailable": "Health Connect isn't available on this device.",
+  "@errorHealthConnectUnavailable": { "description": "Shown when Health Connect is not available" },
+
+  "errorIapFailed": "Purchase couldn't be completed. Please try again.",
+  "@errorIapFailed": { "description": "Shown when an in-app purchase fails" },
+
+  "errorCsvImportFailed": "We couldn't read this file. Make sure it's a CSV with date and weight columns.",
+  "@errorCsvImportFailed": { "description": "Shown when a CSV import file cannot be parsed" },
+
+  "actionContinue": "Continue",
+  "@actionContinue": { "description": "Generic continue action button label" },
+
+  "actionSave": "Save",
+  "@actionSave": { "description": "Generic save action button label" },
+
+  "actionCancel": "Cancel",
+  "@actionCancel": { "description": "Generic cancel action button label" },
+
+  "actionSkip": "Skip for now",
+  "@actionSkip": { "description": "Generic skip action button label" },
+
+  "actionRetry": "Try again",
+  "@actionRetry": { "description": "Generic retry action button label" },
+
+  "scaleWeightLabel": "Scale weight",
+  "@scaleWeightLabel": { "description": "Label for the raw scale weight value" },
+
+  "goalWeightLabel": "Goal weight",
+  "@goalWeightLabel": { "description": "Label for the user's goal weight" },
+
+  "thisWeekLabel": "This week",
+  "@thisWeekLabel": { "description": "Label for the current 7-day rolling period" },
+
+  "deltaVsLastWeek": "vs last week",
+  "@deltaVsLastWeek": { "description": "Delta comparison label when previous period is last week" },
+
+  "deltaVsWeeksAgo": "vs {count} weeks ago",
+  "@deltaVsWeeksAgo": {
+    "description": "Delta comparison label when previous period is n weeks ago",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "2"
+      }
+    }
+  },
+
+  "deltaNoHistory": "Not enough history to compare yet",
+  "@deltaNoHistory": { "description": "Shown when no prior comparison period exists within 8 weeks" },
+
+  "deltaNoEntries": "Log your weight to see progress",
+  "@deltaNoEntries": { "description": "Shown in delta row when no entries exist in the current 7-day period" },
+
+  "deltaComingSoon": "Weekly comparison coming after a few more days",
+  "@deltaComingSoon": { "description": "Shown in delta row when fewer than 5 total entries exist" },
+
+  "welcomeBack": "Welcome back",
+  "@welcomeBack": { "description": "Short welcome back label" },
+
+  "welcomeBackMessage": "Welcome back. Your trend is ready when you are.",
+  "@welcomeBackMessage": { "description": "Dashboard welcome back banner after 14+ days absence" },
+
+  "welcomeBackLongAbsenceNote": "Trend reflects your last logged data. Log today to continue.",
+  "@welcomeBackLongAbsenceNote": { "description": "Muted note below trend weight after 30+ days absence" },
+
+  "keepLogging": "Keep logging",
+  "@keepLogging": { "description": "Short encouragement label to keep logging" },
+
+  "startTracking": "Start tracking",
+  "@startTracking": { "description": "CTA label to start weight tracking" },
+
+  "dashboardEarlyTrendLabel": "Early trend",
+  "@dashboardEarlyTrendLabel": { "description": "Trend weight label when fewer than 5 entries exist (2–4 entries)" },
+
+  "dashboardEarlyTrendSubtext": "Keep logging — your trend gets more accurate each day.",
+  "@dashboardEarlyTrendSubtext": { "description": "Muted subtext shown below trend weight when fewer than 5 entries" },
+
+  "dashboardNoComparisonYet": "Weekly comparison coming soon.",
+  "@dashboardNoComparisonYet": { "description": "Shown when 5+ entries exist but no prior comparison period found" },
+
+  "startingWeightLabel": "Starting weight",
+  "@startingWeightLabel": { "description": "Label for the first logged weight entry when only 1 entry exists" },
+
+  "trendPendingLabel": "Trend pending",
+  "@trendPendingLabel": { "description": "Label for trend weight when only 1 entry exists" },
 
   "signInWithGoogle": "Continue with Google",
   "@signInWithGoogle": { "description": "Google sign-in button label" },
@@ -75,5 +170,114 @@
   "@tipConfirmationTitle": { "description": "Tip confirmation headline" },
 
   "proLabel": "Pro",
-  "@proLabel": { "description": "Pro badge label" }
+  "@proLabel": { "description": "Pro badge label" },
+
+  "emptyStateDashboardTitle": "Your trend starts here",
+  "@emptyStateDashboardTitle": { "description": "Dashboard empty state title" },
+
+  "emptyStateDashboardSubtitle": "Log your weight each morning. Your trend appears after a few days.",
+  "@emptyStateDashboardSubtitle": { "description": "Dashboard empty state subtitle" },
+
+  "emptyStateDashboardAction": "Log today's weight",
+  "@emptyStateDashboardAction": { "description": "Dashboard empty state CTA button label" },
+
+  "emptyStateLogbookTitle": "No entries yet",
+  "@emptyStateLogbookTitle": { "description": "Logbook empty state title" },
+
+  "emptyStateLogbookSubtitle": "Your weight history will appear here.",
+  "@emptyStateLogbookSubtitle": { "description": "Logbook empty state subtitle" },
+
+  "emptyStateLogbookAction": "Log weight",
+  "@emptyStateLogbookAction": { "description": "Logbook empty state CTA button label" },
+
+  "emptyStateGraphTitle": "Not enough data yet",
+  "@emptyStateGraphTitle": { "description": "Graph empty state title" },
+
+  "emptyStateGraphSubtitle": "Log at least 3–5 days to see your trend.",
+  "@emptyStateGraphSubtitle": { "description": "Graph empty state subtitle" },
+
+  "chartTooltipTrend": "Trend: {weight}",
+  "@chartTooltipTrend": {
+    "description": "Chart tooltip trend weight line",
+    "placeholders": {
+      "weight": {
+        "type": "String",
+        "example": "75.2 kg"
+      }
+    }
+  },
+
+  "chartTooltipScale": "Scale: {weight}",
+  "@chartTooltipScale": {
+    "description": "Chart tooltip scale weight line (shown only when an entry exists for that date)",
+    "placeholders": {
+      "weight": {
+        "type": "String",
+        "example": "76.0 kg"
+      }
+    }
+  },
+
+  "chartRange1M": "1M",
+  "@chartRange1M": { "description": "Chart range selector: 30 days" },
+
+  "chartRange3M": "3M",
+  "@chartRange3M": { "description": "Chart range selector: 90 days (Pro)" },
+
+  "chartRangeAll": "All",
+  "@chartRangeAll": { "description": "Chart range selector: all data (Pro)" },
+
+  "notificationReminderBody": "Time to weigh in. Your trend is waiting.",
+  "@notificationReminderBody": { "description": "Daily reminder notification body text" },
+
+  "notificationsForceCloseWarning": "Notifications may not work if the app is force-closed.",
+  "@notificationsForceCloseWarning": { "description": "Warning shown in notification settings about force-close behaviour" },
+
+  "healthConnectDisconnectedBanner": "Health Connect disconnected. Tap to reconnect.",
+  "@healthConnectDisconnectedBanner": { "description": "Non-blocking banner on data settings when Health Connect permission is revoked" },
+
+  "deleteAccountTitle": "Delete account?",
+  "@deleteAccountTitle": { "description": "Account deletion confirmation bottom sheet title" },
+
+  "deleteAccountConfirmBody": "This permanently deletes your account and all {count} weight entries. This cannot be undone.",
+  "@deleteAccountConfirmBody": {
+    "description": "Account deletion confirmation body text with entry count",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "142"
+      }
+    }
+  },
+
+  "deleteAccountExportFirst": "Export your data first",
+  "@deleteAccountExportFirst": { "description": "Link in account deletion confirmation to export data" },
+
+  "deleteAccountTypeToConfirm": "DELETE",
+  "@deleteAccountTypeToConfirm": { "description": "The word the user must type to confirm account deletion" },
+
+  "importDetectedUnit": "We detected these values as {unit}. Is that correct?",
+  "@importDetectedUnit": {
+    "description": "CSV import unit detection confirmation",
+    "placeholders": {
+      "unit": {
+        "type": "String",
+        "example": "kg"
+      }
+    }
+  },
+
+  "importDuplicatesFound": "{count} entries already exist for these dates. Keep existing or replace?",
+  "@importDuplicatesFound": {
+    "description": "CSV import duplicate entries prompt",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "3"
+      }
+    }
+  },
+
+  "importLimitExceeded": "This file has too many entries. Please split it into files of 3,650 entries or fewer.",
+  "@importLimitExceeded": { "description": "Shown when a CSV import file exceeds the 3,650-entry limit" }
 }

@@ -1,3 +1,105 @@
 {
-  "@@locale": "es"
+  "@@locale": "es",
+  "@@last_modified": "2026-12-03",
+
+  "appName": "Skalio",
+
+  "errorGeneric": "Algo salió mal. Por favor, inténtalo de nuevo.",
+  "errorNetwork": "Sin conexión a internet. Revisa tu red.",
+  "errorAuth": "Error al iniciar sesión. Por favor, inténtalo de nuevo.",
+  "errorStorage": "No se pudieron guardar tus datos. Por favor, inténtalo de nuevo.",
+  "errorOffline": "Estás sin conexión. Tus datos están seguros.",
+  "errorWriteFailed": "No se pudo guardar tu registro. Por favor, inténtalo de nuevo.",
+  "errorReadFailed": "No se pudieron cargar tus datos. Desliza hacia abajo para actualizar.",
+  "errorHealthConnectUnavailable": "Health Connect no está disponible en este dispositivo.",
+  "errorIapFailed": "No se pudo completar la compra. Por favor, inténtalo de nuevo.",
+  "errorCsvImportFailed": "No pudimos leer este archivo. Asegúrate de que sea un CSV con columnas de fecha y peso.",
+
+  "actionContinue": "Continuar",
+  "actionSave": "Guardar",
+  "actionCancel": "Cancelar",
+  "actionSkip": "Omitir por ahora",
+  "actionRetry": "Intentar de nuevo",
+
+  "scaleWeightLabel": "Peso en báscula",
+  "goalWeightLabel": "Peso objetivo",
+  "thisWeekLabel": "Esta semana",
+  "deltaVsLastWeek": "vs la semana pasada",
+  "deltaVsWeeksAgo": "vs hace {count} semanas",
+  "deltaNoHistory": "Aún no hay suficiente historial para comparar",
+  "deltaNoEntries": "Registra tu peso para ver tu progreso",
+  "deltaComingSoon": "La comparación semanal llegará en unos días más",
+
+  "welcomeBack": "Bienvenido de nuevo",
+  "welcomeBackMessage": "Bienvenido de nuevo. Tu tendencia está lista cuando tú lo estés.",
+  "welcomeBackLongAbsenceNote": "La tendencia refleja tu último registro. Registra hoy para continuar.",
+  "keepLogging": "Sigue registrando",
+  "startTracking": "Comenzar seguimiento",
+
+  "dashboardEarlyTrendLabel": "Tendencia inicial",
+  "dashboardEarlyTrendSubtext": "Sigue registrando — tu tendencia se vuelve más precisa cada día.",
+  "dashboardNoComparisonYet": "La comparación semanal llegará pronto.",
+  "startingWeightLabel": "Peso inicial",
+  "trendPendingLabel": "Tendencia pendiente",
+
+  "signInWithGoogle": "Continuar con Google",
+
+  "onboardingWelcomeTitle": "Conoce tu peso de tendencia",
+  "onboardingWelcomeBody": "Los pesajes diarios son imprecisos. Skalio te muestra la señal real — tu peso de tendencia suavizado.",
+  "onboardingGoalLabel": "Mi objetivo es",
+
+  "goalLose": "Bajar de peso",
+  "goalGain": "Subir de peso",
+  "goalMaintain": "Mantener el peso",
+
+  "unitMetric": "kg",
+  "unitImperial": "lbs",
+
+  "dashboardTrendLabel": "Peso de tendencia",
+  "dashboardRawLabel": "Hoy",
+
+  "logWeightButton": "Registrar peso",
+  "logConfirmationTitle": "¡Registrado!",
+
+  "settingsTitle": "Ajustes",
+  "settingsAccountSection": "Cuenta",
+  "settingsDataSection": "Datos",
+  "signOut": "Cerrar sesión",
+
+  "tipJarTitle": "Apoya Skalio",
+  "tipConfirmationTitle": "¡Gracias!",
+
+  "proLabel": "Pro",
+
+  "emptyStateDashboardTitle": "Tu tendencia comienza aquí",
+  "emptyStateDashboardSubtitle": "Registra tu peso cada mañana. Tu tendencia aparecerá en unos días.",
+  "emptyStateDashboardAction": "Registrar el peso de hoy",
+
+  "emptyStateLogbookTitle": "Sin registros aún",
+  "emptyStateLogbookSubtitle": "Tu historial de peso aparecerá aquí.",
+  "emptyStateLogbookAction": "Registrar peso",
+
+  "emptyStateGraphTitle": "Aún no hay suficientes datos",
+  "emptyStateGraphSubtitle": "Registra al menos 3–5 días para ver tu tendencia.",
+
+  "chartTooltipTrend": "Tendencia: {weight}",
+  "chartTooltipScale": "Báscula: {weight}",
+
+  "chartRange1M": "1M",
+  "chartRange3M": "3M",
+  "chartRangeAll": "Todo",
+
+  "notificationReminderBody": "Hora de pesarte. Tu tendencia te espera.",
+  "notificationsForceCloseWarning": "Las notificaciones pueden no funcionar si la app está forzada a cerrar.",
+
+  "healthConnectDisconnectedBanner": "Health Connect desconectado. Toca para reconectar.",
+
+  "deleteAccountTitle": "¿Eliminar cuenta?",
+  "deleteAccountConfirmBody": "Esto elimina permanentemente tu cuenta y todos tus {count} registros de peso. No se puede deshacer.",
+  "deleteAccountExportFirst": "Exporta tus datos primero",
+  "deleteAccountTypeToConfirm": "ELIMINAR",
+
+  "importDetectedUnit": "Detectamos estos valores como {unit}. ¿Es correcto?",
+  "importDuplicatesFound": "{count} registros ya existen para estas fechas. ¿Mantener los existentes o reemplazar?",
+  "importLimitExceeded": "Este archivo tiene demasiadas entradas. Divídelo en archivos de 3.650 entradas o menos."
 }
