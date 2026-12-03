@@ -29,56 +29,56 @@ abstract class AppRoutes {
   static const String welcome = '/welcome';
 
   /// Route path for the goal and unit selection screen.
-  static const String goalUnit = '/onboarding/goal-unit';
+  static const String goalUnit = '/goal-unit';
 
   /// Route path for the first weight entry screen.
-  static const String firstWeight = '/onboarding/first-weight';
+  static const String firstWeight = '/first-weight';
 
   /// Route path for the goal weight screen.
-  static const String goalWeight = '/onboarding/goal-weight';
+  static const String goalWeight = '/goal-weight';
 
   /// Route path for the pro feature awareness screen.
-  static const String proAwareness = '/onboarding/pro-awareness';
+  static const String proAwareness = '/pro-awareness';
 
   /// Route path for the main dashboard screen.
-  static const String dashboard = '/';
+  static const String dashboard = '/dashboard';
 
   /// Route path for the log weight screen.
   static const String logWeight = '/log-weight';
 
   /// Route path for the log weight confirmation screen.
-  static const String logConfirmation = '/log-weight/confirmation';
+  static const String logConfirmation = '/log-confirmation';
 
   /// Route path for the trend graph screen.
-  static const String graph = '/history/graph';
+  static const String graph = '/graph';
 
   /// Route path for the logbook list screen.
-  static const String logbook = '/history/logbook';
+  static const String logbook = '/logbook';
 
   /// Route path for editing a specific entry by ID.
-  static const String editEntry = '/entry/:id/edit';
+  static const String editEntry = '/edit-entry/:id';
 
   /// Route path for the settings screen.
   static const String settings = '/settings';
 
   /// Route path for the data management settings screen.
-  static const String dataSettings = '/settings/data';
+  static const String dataSettings = '/data';
 
   /// Route path for the account settings screen.
-  static const String accountSettings = '/settings/account';
+  static const String accountSettings = '/account';
 
   /// Route path for the tip jar screen.
   static const String tipJar = '/tip-jar';
 
   /// Route path for the tip confirmation screen.
-  static const String tipConfirmation = '/tip-jar/confirmation';
+  static const String tipConfirmation = '/tip-confirmation';
 }
 
 /// Provides the configured [GoRouter] instance.
 @riverpod
 GoRouter appRouter(Ref ref) {
   return GoRouter(
-    initialLocation: AppRoutes.dashboard,
+    initialLocation: AppRoutes.welcome,
     routes: [
       GoRoute(
         path: AppRoutes.signIn,

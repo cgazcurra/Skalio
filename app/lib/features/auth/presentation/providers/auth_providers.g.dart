@@ -52,20 +52,26 @@ final class AuthRepositoryProvider
   }
 }
 
-String _$authRepositoryHash() => r'827d48289fca9ff7300a551270d89129c3b7693f';
+String _$authRepositoryHash() => r'50a1d563eb512e3d26c62f7d6917fbcc58928eef';
 
-/// Streams the current [AuthState] based on Firebase Auth user changes.
+/// Streams the current [AuthState].
+///
+/// Stub: always yields authenticated with a local user id.
 
 @ProviderFor(authStateStream)
 final authStateStreamProvider = AuthStateStreamProvider._();
 
-/// Streams the current [AuthState] based on Firebase Auth user changes.
+/// Streams the current [AuthState].
+///
+/// Stub: always yields authenticated with a local user id.
 
 final class AuthStateStreamProvider
     extends
         $FunctionalProvider<AsyncValue<AuthState>, AuthState, Stream<AuthState>>
     with $FutureModifier<AuthState>, $StreamProvider<AuthState> {
-  /// Streams the current [AuthState] based on Firebase Auth user changes.
+  /// Streams the current [AuthState].
+  ///
+  /// Stub: always yields authenticated with a local user id.
   AuthStateStreamProvider._()
     : super(
         from: null,
@@ -91,4 +97,4 @@ final class AuthStateStreamProvider
   }
 }
 
-String _$authStateStreamHash() => r'0deb31ace163909566eac000984e2bd8774df06e';
+String _$authStateStreamHash() => r'79039edbc70ae898649c6c25a3cc32e89f708ed9';

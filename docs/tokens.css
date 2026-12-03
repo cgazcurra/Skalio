@@ -1,0 +1,89 @@
+/* Skalio Design System — Tokens */
+
+:root {
+  /* ===== Spacing (4pt base) ===== */
+  --space-0: 0px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* ===== Radius ===== */
+  --radius-xs: 6px;     /* tiny chips, inline tags */
+  --radius-sm: 10px;    /* chips, pills, small controls */
+  --radius-md: 16px;    /* cards, list rows */
+  --radius-lg: 24px;    /* large cards, dialogs */
+  --radius-xl: 28px;    /* bottom sheets (Material 3 standard) */
+  --radius-pill: 999px;
+
+  /* ===== Type ===== */
+  --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'DM Mono', 'SF Mono', 'Roboto Mono', monospace;
+
+  /* ===== Accent (shared across themes) ===== */
+  --accent-from: #818cf8;
+  --accent-to:   #a78bfa;
+  --accent-solid: #8b8ff5;          /* fallback solid for tiny areas */
+  --accent-gradient: linear-gradient(135deg, #818cf8 0%, #a78bfa 100%);
+
+  /* Elevation — subtle, never theatrical */
+  --elev-1: 0 1px 2px rgba(8, 9, 18, 0.06);
+  --elev-2: 0 6px 24px -12px rgba(8, 9, 18, 0.18);
+}
+
+/* ===== Light theme (warm-neutral, low saturation) ===== */
+:root, [data-theme="light"] {
+  --bg:            #fafaf7;   /* page */
+  --surface:       #ffffff;   /* card */
+  --surface-high:  #f3f3ee;   /* nested / chip bed */
+
+  --text-primary:   #1a1b1f;
+  --text-secondary: #4d4f57;
+  --text-muted:     #8b8d96;
+
+  --border:    #ececea;
+  --divider:   #f1f1ee;
+
+  --success: #2e8a5c;
+  --error:   #c2543d;
+
+  --accent-text: #6c63e8;     /* WCAG AA on light surface */
+  --accent-tint: #eeefff;     /* selection bed */
+
+  --scrim: rgba(8, 9, 18, 0.04);
+}
+
+/* ===== Dark theme (cool-neutral, near-black) ===== */
+[data-theme="dark"] {
+  --bg:           #0e0f13;
+  --surface:      #16181f;
+  --surface-high: #1d2029;
+
+  --text-primary:   #ececef;
+  --text-secondary: #a4a7b3;
+  --text-muted:     #6b6e7a;
+
+  --border:    #232631;
+  --divider:   #1c1e26;
+
+  --success: #6dd29c;
+  --error:   #e88a72;
+
+  --accent-text: #a5acff;
+  --accent-tint: rgba(129, 140, 248, 0.12);
+
+  --scrim: rgba(0, 0, 0, 0.4);
+}
+
+/* Tabular figures everywhere by default for numbers in mono */
+.mono, .num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}

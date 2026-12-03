@@ -53,4 +53,4 @@ final class MeasurementsStreamProvider
 }
 
 String _$measurementsStreamHash() =>
-    r'487e60d86370b3c4cbbaacc1a62525c3d94693cb';
+    r'1873a29ea0fb141e069a62ccdfd55bafb55c2cc5';

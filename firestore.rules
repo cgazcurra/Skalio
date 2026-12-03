@@ -1,0 +1,37 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Helper: request must be from a verified app AND authenticated user.
+    // Both App Check token AND authentication are required for every request.
+    function isVerifiedUser(uid) {
+      return request.auth != null
+          && request.auth.uid == uid
+          && request.app != null; // Requires valid App Check token
+    }
+
+    // Users can only access their own profile and subcollections
+    match /users/{uid} {
+      allow read, write: if isVerifiedUser(uid);
+
+      match /preferences/{doc} {
+        allow read, write: if isVerifiedUser(uid);
+      }
+
+      match /subscription/{doc} {
+        allow read: if isVerifiedUser(uid);
+        allow write: if false; // Never written directly from client
+      }
+    }
+
+    // Users can only access measurements they own
+    match /measurements/{measurementId} {
+      allow read, write: if request.app != null
+          && request.auth != null
+          && request.auth.uid == resource.data.uid;
+      allow create: if request.app != null
+          && request.auth != null
+          && request.auth.uid == request.resource.data.uid;
+    }
+  }
+}
